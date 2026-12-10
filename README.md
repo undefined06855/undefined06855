@@ -1,4 +1,4 @@
-# ![my sponge icon](sponge-1024.png) Kenzou (undefined0)
+# <img src="sponge-1024.png" height=20/> Kenzou (undefined0)
 
 Hi! You probably know me from my [Geode Mods](https://geode-sdk.org/mods?per_page=100&developer=undefined06855), but I
 also make websites, Minecraft mods, and other things!
