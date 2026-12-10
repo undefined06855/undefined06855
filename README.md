@@ -3,7 +3,7 @@
 Hi! You probably know me from my [Geode Mods](https://geode-sdk.org/mods?per_page=100&developer=undefined06855), but I
 also make websites, Minecraft mods, and other things!
 
-I'm from South England, and am currently finishing my A-levels. I have experience working with C and C++, website
+I'm from south west England, and am currently finishing my A-levels. I have experience working with C and C++, website
 technologies like HTML, JS and TS, and CSS, and other miscellaneous skills like Python.
 
 ### Links and Tools
